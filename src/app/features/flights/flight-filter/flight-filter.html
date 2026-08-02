@@ -1,0 +1,33 @@
+<div class="filters">
+
+  <div class="filter-group">
+
+    <label>Status</label>
+
+    <select
+      [value]="selectedStatus()"
+      (change)="onStatusChange($event)">
+
+      <option>All</option>
+      <option>On Time</option>
+      <option>Delayed</option>
+      <option>Cancelled</option>
+
+    </select>
+
+  </div>
+
+  <div class="filter-group">
+
+    <label>Destination</label>
+
+    <input
+      type="text"
+      placeholder="Search destination..."
+      [value]="destination()"
+      (input)="onDestinationChange($event)"
+    >
+
+  </div>
+
+</div>

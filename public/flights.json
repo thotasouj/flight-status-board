@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "origin": "Hyderabad",
+    "destination": "Delhi",
+    "arrivalTime": "2026-07-28T18:30:00",
+    "status": "On Time"
+  },
+  {
+    "id": 2,
+    "origin": "Mumbai",
+    "destination": "Bengaluru",
+    "arrivalTime": "2026-07-28T18:45:00",
+    "status": "Delayed"
+  },
+  {
+    "id": 3,
+    "origin": "Chennai",
+    "destination": "Hyderabad",
+    "arrivalTime": "2026-07-28T19:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": 4,
+    "origin": "Kolkata",
+    "destination": "Pune",
+    "arrivalTime": "2026-07-28T19:15:00",
+    "status": "On Time"
+  },
+  {
+    "id": 5,
+    "origin": "Goa",
+    "destination": "Delhi",
+    "arrivalTime": "2026-07-28T19:30:00",
+    "status": "Delayed"
+  },
+  {
+    "id": 6,
+    "origin": "Ahmedabad",
+    "destination": "Hyderabad",
+    "arrivalTime": "2026-07-28T19:45:00",
+    "status": "On Time"
+  },
+  {
+    "id": 7,
+    "origin": "Delhi",
+    "destination": "Mumbai",
+    "arrivalTime": "2026-07-28T20:00:00",
+    "status": "Cancelled"
+  },
+  {
+    "id": 8,
+    "origin": "Pune",
+    "destination": "Chennai",
+    "arrivalTime": "2026-07-28T20:15:00",
+    "status": "On Time"
+  },
+  {
+    "id": 9,
+    "origin": "Bengaluru",
+    "destination": "Goa",
+    "arrivalTime": "2026-07-28T20:30:00",
+    "status": "Delayed"
+  },
+  {
+    "id": 10,
+    "origin": "Jaipur",
+    "destination": "Delhi",
+    "arrivalTime": "2026-07-28T20:45:00",
+    "status": "On Time"
+  }
+]

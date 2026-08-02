@@ -1,0 +1,49 @@
+
+<table>
+
+  <thead>
+
+    <tr>
+
+      <th>Origin</th>
+      <th>Destination</th>
+      <th>Arrival</th>
+      <th>Status</th>
+
+    </tr>
+
+  </thead>
+
+  <tbody>
+
+    @for (flight of flights(); track flight.id) {
+
+      <tr>
+
+        <td>{{ flight.origin }}</td>
+
+        <td>{{ flight.destination }}</td>
+
+        <td>{{ flight.arrivalTime }}</td>
+
+        <td>
+
+          <span
+            class="status"
+            [class.on-time]="flight.status === 'On Time'"
+            [class.delayed]="flight.status === 'Delayed'"
+            [class.cancelled]="flight.status === 'Cancelled'">
+
+            {{ flight.status }}
+
+          </span>
+
+        </td>
+
+      </tr>
+
+    }
+
+  </tbody>
+
+</table>

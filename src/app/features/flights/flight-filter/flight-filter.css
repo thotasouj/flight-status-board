@@ -1,0 +1,40 @@
+.filters {
+
+  display: flex;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 20px;
+
+}
+
+.filter-group {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+label {
+
+  margin-bottom: 6px;
+
+  font-weight: bold;
+
+}
+
+input,
+select {
+
+  width: 220px;
+
+  padding: 10px;
+
+  border-radius: 6px;
+
+  border: 1px solid #ccc;
+
+}

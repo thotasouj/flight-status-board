@@ -1,0 +1,45 @@
+<div class="container">
+
+  <h1>✈️ Flight Status Board</h1>
+
+  <app-flight-filter
+
+    [selectedStatus]="selectedStatus()"
+
+    [destination]="destinationSearch()"
+
+    (statusChanged)="onStatusChanged($event)"
+
+    (destinationChanged)="onDestinationChanged($event)">
+
+  </app-flight-filter>
+
+  <div class="summary">
+
+    Total Flights:
+
+    <strong>{{ totalFlights() }}</strong>
+
+  </div>
+
+  @if (loading()) {
+
+    <div class="loading">
+
+      Loading latest flight information...
+
+    </div>
+
+  }
+
+  @else {
+
+    <app-flight-list
+
+      [flights]="top10Flights()">
+
+    </app-flight-list>
+
+  }
+
+</div>

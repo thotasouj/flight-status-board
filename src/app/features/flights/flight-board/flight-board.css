@@ -1,0 +1,59 @@
+:host {
+
+  display: block;
+
+  background: #f4f6f9;
+
+  min-height: 100vh;
+
+  padding: 40px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.container {
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 18px rgba(0,0,0,.15);
+
+}
+
+h1 {
+
+  text-align: center;
+
+  color: #1565c0;
+
+  margin-bottom: 30px;
+
+}
+
+.summary {
+
+  margin: 20px 0;
+
+  font-size: 18px;
+
+}
+
+.loading {
+
+  text-align: center;
+
+  padding: 20px;
+
+  color: #1565c0;
+
+  font-weight: bold;
+
+}
